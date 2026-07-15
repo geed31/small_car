@@ -1,0 +1,37 @@
+# ===== Keil build artifacts =====
+keil/Objects/
+keil/Listings/
+keil/DebugConfig/
+keil/RTE/
+*.uvguix.*
+*.uvoptx.bak
+*.bak
+*.dep
+*.crf
+*.d
+*.o
+*.lst
+*.htm
+*.build_log.htm
+*.map
+
+# ===== Compiled/binary outputs =====
+*.axf
+*.hex
+*.bin
+*.elf
+
+# ===== SysConfig cache/logs =====
+.sysconfig/
+*.log
+
+# ===== Editor / OS =====
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ===== Claude local =====
+.claude/
